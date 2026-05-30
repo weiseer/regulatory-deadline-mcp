@@ -1,0 +1,19 @@
+{
+  "name": "@weiseer/regulatory-deadline-mcp",
+  "version": "0.1.0",
+  "mcpName": "io.github.weiseer/regulatory-deadline",
+  "description": "FinCEN/SEC/EU AI Act/GDPR deadline tracker for AI agents.",
+  "type": "module",
+  "bin": { "regulatory-deadline-mcp": "./index.js" },
+  "main": "./index.js",
+  "files": ["index.js", "regulatory.json", "README.md"],
+  "scripts": { "start": "node index.js" },
+  "keywords": ["mcp", "model-context-protocol", "ai-agent", "weiseer"],
+  "author": "weiseer <wei@weiseer.com>",
+  "license": "Apache-2.0",
+  "repository": { "type": "git", "url": "https://github.com/weiseer/regulatory-deadline-mcp.git" },
+  "homepage": "https://github.com/weiseer/regulatory-deadline-mcp#readme",
+  "bugs": { "url": "https://github.com/weiseer/regulatory-deadline-mcp/issues" },
+  "engines": { "node": ">=18.0.0" },
+  "dependencies": { "@modelcontextprotocol/sdk": "^0.6.0" }
+}
